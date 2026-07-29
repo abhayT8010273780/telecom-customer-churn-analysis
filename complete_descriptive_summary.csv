@@ -1,0 +1,15 @@
+Column,Type,Count,Mean,Median,Min,Max,Std,Missing,Missing %,Outliers
+phone_no,Numerical,2000,3744826.0,3744099.0,3271319,4229964,275350.38,0,0.0,0
+age,Numerical,2000,38.69,37.0,18,82,10.21,0,0.0,63
+no_of_days_subscribed,Numerical,2000,99.75,99.0,1,243,39.76,0,0.0,11
+weekly_mins_watched,Numerical,2000,270.18,269.925,0.0,526.2,80.55,0,0.0,18
+minimum_daily_mins,Numerical,2000,10.2,10.2,0.0,20.0,2.79,0,0.0,25
+maximum_daily_mins,Numerical,2000,30.62,30.59,0.0,59.64,9.13,0,0.0,18
+weekly_max_night_mins,Numerical,2000,100.42,101.0,42,175,19.53,0,0.0,9
+videos_watched,Numerical,2000,4.48,4.0,0,19,2.49,0,0.0,51
+maximum_days_inactive,Numerical,2000,3.25,3.0,0.0,6.0,0.8,28,1.4,24
+customer_support_calls,Numerical,2000,1.55,1.0,0,9,1.32,0,0.0,161
+churn,Numerical,2000,0.13,0.0,0.0,1.0,0.34,35,1.75,262
+gender,Categorical,2000,-,-,-,-,-,24,1.2,-
+multi_screen,Categorical,2000,-,-,-,-,-,0,0.0,-
+mail_subscribed,Categorical,2000,-,-,-,-,-,0,0.0,-
