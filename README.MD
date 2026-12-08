@@ -36,7 +36,7 @@ Teli_Task/
 │   ├── categorical/
 │   └── numerical/
 │
-└── .ipynb_checkpoints/
+
 ```
 
 ---
